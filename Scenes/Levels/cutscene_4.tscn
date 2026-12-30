@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/cutscene.gd" id="1"]
+[ext_resource type="VideoStream" path="res://Assets/Videos/gecis_4_sakura.ogv" id="2"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Jersey15-Regular.ttf" id="3"]
+
+[node name="cutscene_4" type="Node2D"]
+script = ExtResource("1")
+next_scene = "res://Scenes/Levels/Level_05.tscn"
+
+[node name="Zemin" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+texture_filter = 1
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+stream = ExtResource("2")
+expand = true
+
+[node name="SkipLabel" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.75)
+offset_left = 912.0
+offset_top = 12.0
+offset_right = 1132.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(1, 0.953, 0.839, 1)
+theme_override_colors/font_outline_color = Color(0.063, 0.086, 0.102, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 24
+text = "Geç: Boşluk"
+horizontal_alignment = 2
