@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://yx53n7rx2ehe"
+path="res://.godot/imported/The Path of Wind (From My Neighbour Totoro) (Cover Version).mp3-d03b5c8cef553a695b091fb9f2b8d773.mp3str"
+
+[deps]
+
+source_file="res://Assets/Sound/The Path of Wind (From My Neighbour Totoro) (Cover Version).mp3"
+dest_files=["res://.godot/imported/The Path of Wind (From My Neighbour Totoro) (Cover Version).mp3-d03b5c8cef553a695b091fb9f2b8d773.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
