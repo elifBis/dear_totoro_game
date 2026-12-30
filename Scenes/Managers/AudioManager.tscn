@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bssjjygu83iwl"]
+
+[ext_resource type="Script" uid="uid://da11xjja1ocm7" path="res://Scripts/AudioManager.gd" id="1_hp1cr"]
+[ext_resource type="AudioStream" uid="uid://cyjn00m1ehkp1" path="res://Assets/Sound/FX/jump.wav" id="2_esrla"]
+[ext_resource type="AudioStream" uid="uid://d2yw2hs5pd8cm" path="res://Assets/Sound/FX/coin_pickup.wav" id="3_qes3j"]
+[ext_resource type="AudioStream" uid="uid://b5gyns7mtiq0d" path="res://Assets/Sound/FX/hurt.wav" id="4_84782"]
+[ext_resource type="AudioStream" uid="uid://cbquowt7cd3d6" path="res://Assets/Sound/FX/level_complete.wav" id="5_84782"]
+[ext_resource type="AudioStream" uid="uid://yx53n7rx2ehe" path="res://Assets/Sound/The Path of Wind (From My Neighbour Totoro) (Cover Version).mp3" id="6_y7mjd"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/respawn.wav" id="s_respawn"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/heart.wav" id="s_heart"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/lantern.wav" id="s_lantern"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/portal.wav" id="s_portal"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/menu_click.wav" id="s_menu_click"]
+
+[node name="AudioManager" type="Node" unique_id=600332726]
+script = ExtResource("1_hp1cr")
+
+[node name="JumpSfx" type="AudioStreamPlayer" parent="." unique_id=896189214]
+stream = ExtResource("2_esrla")
+volume_db = -3.0
+
+[node name="CoinPickup" type="AudioStreamPlayer" parent="." unique_id=798703020]
+stream = ExtResource("3_qes3j")
+
+[node name="DeathSfx" type="AudioStreamPlayer" parent="." unique_id=1635543948]
+stream = ExtResource("4_84782")
+volume_db = -3.0
+
+[node name="RespawnSfx" type="AudioStreamPlayer" parent="." unique_id=269814703]
+stream = ExtResource("s_respawn")
+volume_db = -4.0
+
+[node name="LevelCompleteSfx" type="AudioStreamPlayer" parent="." unique_id=2102885584]
+stream = ExtResource("5_84782")
+volume_db = -4.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1238390315]
+stream = ExtResource("6_y7mjd")
+autoplay = true
+
+[node name="HeartSfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("s_heart")
+volume_db = -4.0
+
+[node name="LanternSfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("s_lantern")
+volume_db = -4.0
+
+[node name="PortalSfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("s_portal")
+volume_db = -4.0
+
+[node name="MenuClickSfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("s_menu_click")
+volume_db = -4.0

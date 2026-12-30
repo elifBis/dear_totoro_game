@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Checkpoint.gd" id="1_u2dfq"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/fener_yanik.png" id="2_kq68e"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/glow.tres" id="3_aby1t"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/fener_sonuk.png" id="4_spvtf"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_i43yy"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tjv4q"]
+size = Vector2(60, 90)
+
+[node name="Checkpoint" type="Area2D" unique_id=2112572169]
+script = ExtResource("1_u2dfq")
+lit_texture = ExtResource("2_kq68e")
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=531546998]
+visible = false
+modulate = Color(1, 0.72, 0.35, 0.55)
+material = SubResource("CanvasItemMaterial_i43yy")
+position = Vector2(0, -46)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_aby1t")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1840940918]
+texture_filter = 1
+position = Vector2(0, -33)
+texture = ExtResource("4_spvtf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1577754210]
+position = Vector2(0, -45)
+shape = SubResource("RectangleShape2D_tjv4q")

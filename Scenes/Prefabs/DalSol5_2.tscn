@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/dal_5_2.png" id="1_mtjmb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wqwcd"]
+size = Vector2(124, 16)
+
+[node name="Dal" type="StaticBody2D" unique_id=1181790087]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2122811394]
+texture_filter = 1
+position = Vector2(0, 58)
+texture = ExtResource("1_mtjmb")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1887059904]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_wqwcd")
+one_way_collision = true

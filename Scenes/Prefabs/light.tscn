@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c26ai6wiwukwe"]
+
+[ext_resource type="Script" uid="uid://d3i8euts3e7an" path="res://Scripts/light.gd" id="1_yv2n0"]
+[ext_resource type="Texture2D" uid="uid://bsf0748ebio7a" path="res://Assets/Textures/coin.png" id="2_yv2n0"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/glow.tres" id="9_glow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_02log"]
+size = Vector2(35, 28)
+
+[node name="light" type="Area2D" unique_id=2015254741]
+script = ExtResource("1_yv2n0")
+
+[node name="Glow" type="Sprite2D" parent="."]
+modulate = Color(0.62, 0.35, 0.95, 0.85)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("9_glow")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=866841304]
+position = Vector2(-0.6249995, 0.46575356)
+scale = Vector2(0.064941406, 0.05693493)
+texture = ExtResource("2_yv2n0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1316541165]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_02log")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=149012421]
+rect = Rect2(-17, -14, 35, 29)
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

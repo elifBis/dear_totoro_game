@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/LevelFinishDoor.gd" id="1_bto8y"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/torii.png" id="2_ahmow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34g1n"]
+size = Vector2(44, 88)
+
+[node name="LevelFinishDoor" type="Area2D" unique_id=1468295503]
+script = ExtResource("1_bto8y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=807382735]
+texture_filter = 1
+position = Vector2(0, -70)
+texture = ExtResource("2_ahmow")
+region_rect = Rect2(320, 320, 64, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1296379772]
+position = Vector2(0, -45)
+shape = SubResource("RectangleShape2D_34g1n")

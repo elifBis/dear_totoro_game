@@ -1,0 +1,58 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/cutscene.gd" id="1"]
+[ext_resource type="VideoStream" path="res://Assets/Videos/final.ogv" id="2"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Jersey15-Regular.ttf" id="3"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Star Choco.ttf" id="4"]
+
+[node name="cutscene_final" type="Node2D"]
+script = ExtResource("1")
+next_scene = "res://Scenes/MainMenu.tscn"
+is_ending = true
+
+[node name="Zemin" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(1, 0.973, 0.933, 1)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+texture_filter = 1
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+stream = ExtResource("2")
+expand = true
+
+[node name="SkipLabel" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.75)
+offset_left = 912.0
+offset_top = 12.0
+offset_right = 1132.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(1, 0.953, 0.839, 1)
+theme_override_colors/font_outline_color = Color(0.063, 0.086, 0.102, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 24
+text = "Geç: Boşluk"
+horizontal_alignment = 2
+
+[node name="EndLabel" type="Label" parent="."]
+visible = false
+offset_left = 0.0
+offset_top = 234.0
+offset_right = 1152.0
+offset_bottom = 414.0
+theme_override_colors/font_color = Color(0.91, 0.73, 0, 1)
+theme_override_colors/font_outline_color = Color(0.29, 0.18, 0.16, 1)
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 84
+text = "Oyun Bitti!"
+horizontal_alignment = 1
+vertical_alignment = 1

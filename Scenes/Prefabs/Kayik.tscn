@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/MovingPlatform.gd" id="1_vibn4"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/kayik.png" id="2_v1tsq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hy1hm"]
+size = Vector2(152, 16)
+
+[node name="Kayik" type="AnimatableBody2D" unique_id=486974693]
+script = ExtResource("1_vibn4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=565292013]
+texture_filter = 1
+position = Vector2(0, 10)
+texture = ExtResource("2_v1tsq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=256346460]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_hy1hm")
+one_way_collision = true

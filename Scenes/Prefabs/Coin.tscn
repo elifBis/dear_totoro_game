@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Coin.gd" id="1_hh4vd"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/palamut.png" id="2_sx5sc"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/star_07.png" id="3_7eb8x"]
+
+[sub_resource type="Curve" id="Curve_yh7uo"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.494709, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_kkhmu"]
+offsets = PackedFloat32Array(0.625, 1)
+colors = PackedColorArray(0.914063, 0.734375, 0, 1, 1, 1, 1, 0)
+
+[node name="Coin" type="Area2D" unique_id=1163268748]
+script = ExtResource("1_hh4vd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2021619978]
+position = Vector2(-2.3841858e-07, 0)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_sx5sc")
+region_rect = Rect2(647.7041, 354.49396, 772.9663, 1361.344)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=147936080]
+position = Vector2(31.567442, 50.153717)
+scale = Vector2(0.7750003, 0.703125)
+polygon = PackedVector2Array(-45.877335, -95.32974, -36.877335, -95.32974, -29.877335, -90.32974, -28.877335, -72.329735, -34.877335, -47.329735, -45.877335, -47.329735, -53.877327, -70.329735, -53.877327, -89.32974)
+
+[node name="CoinSparkles" type="CPUParticles2D" parent="." unique_id=554948349]
+visible = false
+position = Vector2(-1, 9)
+amount = 4
+texture = ExtResource("3_7eb8x")
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 40.0
+damping_min = 0.5
+damping_max = 0.5
+scale_amount_min = 0.04
+scale_amount_max = 0.1
+scale_amount_curve = SubResource("Curve_yh7uo")
+color_ramp = SubResource("Gradient_kkhmu")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

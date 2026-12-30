@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dhkgf7ryk6j2s"]
+
+[ext_resource type="Script" uid="uid://b6n5j5xutxpji" path="res://Scripts/tombstone.gd" id="1_s0ka0"]
+[ext_resource type="Texture2D" uid="uid://b51sfoupvhk1p" path="res://Assets/Textures/tree.png" id="2_s0ka0"]
+[ext_resource type="Script" uid="uid://b85xqntln43pw" path="res://Scripts/tree.gd" id="3_udfto"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_02log"]
+size = Vector2(66, 60)
+
+[node name="tombstone" type="Area2D" unique_id=2001934800]
+script = ExtResource("1_s0ka0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=209979189]
+position = Vector2(-3.8146973e-06, 0)
+scale = Vector2(0.07485179, 0.05106889)
+texture = ExtResource("2_s0ka0")
+region_enabled = true
+region_rect = Rect2(101.055176, 204.88599, 1868.9634, 1684.3748)
+
+[node name="ShootPoint" type="Marker2D" parent="." unique_id=1487069310]
+visible = false
+
+[node name="ShootTimer" type="Timer" parent="." unique_id=1212192011]
+wait_time = 2.0
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=278792832]
+script = ExtResource("3_udfto")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=278990751]
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_02log")

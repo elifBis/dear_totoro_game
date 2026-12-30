@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/SealedWall.gd" id="1_sqv02"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/muhurlu_duvar.png" id="2_calbt"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Jersey15-Regular.ttf" id="3_5odto"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hayol"]
+size = Vector2(60, 576)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oqcu3"]
+size = Vector2(300, 640)
+
+[node name="SealedWall" type="StaticBody2D" unique_id=282333458]
+script = ExtResource("1_sqv02")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=61546919]
+texture_filter = 1
+position = Vector2(0, -288)
+texture = ExtResource("2_calbt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=180941321]
+position = Vector2(0, -288)
+shape = SubResource("RectangleShape2D_hayol")
+
+[node name="Hint" type="Area2D" parent="." unique_id=2071576608]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hint" unique_id=1596284005]
+position = Vector2(0, -320)
+shape = SubResource("RectangleShape2D_oqcu3")
+
+[node name="Label" type="Label" parent="." unique_id=1232264821]
+self_modulate = Color(2, 1.95, 1.4, 1)
+offset_left = -280.0
+offset_top = -230.0
+offset_right = -20.0
+offset_bottom = -170.0
+theme_override_colors/font_color = Color(1, 0.9529412, 0.8392157, 1)
+theme_override_colors/font_outline_color = Color(0.0627451, 0.08627451, 0.101960786, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_5odto")
+theme_override_font_sizes/font_size = 28
+text = "Yol mühürlü.
+Kütüğün içine gir."
+horizontal_alignment = 1

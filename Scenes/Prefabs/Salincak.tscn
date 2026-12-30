@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/MovingPlatform.gd" id="1_u3lyl"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/salincak.png" id="2_g230i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qnkaj"]
+size = Vector2(140, 16)
+
+[node name="Salincak" type="AnimatableBody2D" unique_id=698662444]
+script = ExtResource("1_u3lyl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=361201352]
+texture_filter = 1
+position = Vector2(0, -44)
+texture = ExtResource("2_g230i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=938113260]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_qnkaj")
+one_way_collision = true
