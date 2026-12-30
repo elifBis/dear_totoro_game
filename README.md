@@ -92,6 +92,6 @@ docs/      README görselleri
 | Zemin setleri, ağaç blokları, kapı, fener, kalp, kayık, taş, ses efektleri, bölüm 4 ve 5 düzeni ve bazı script'ler | Claude yapay zekâ desteğiyle hazırlandı | |
 | Jersey 15 fontu | Google Fonts | SIL OFL 1.1 |
 | Totoro ve is topu karakterleri | My Neighbor Totoro, Studio Ghibli | Hak sahibine aittir |
-| Müzik | "The Path of the Wind", Joe Hisaishi, cover sürüm: KAYNAK EKLE | Hak sahibine aittir |
+| Müzik | "The Path of the Wind", Joe Hisaishi, cover sürüm| Hak sahibine aittir |
 | Ara sahne animasyonları ve sesleri | Claude yapay zekâ desteğiyle, bu oyun için kodla çizildi | |
 | Kütük, diken, palamut görselleri ve diğer fontlar | KAYNAK EKLE | |
